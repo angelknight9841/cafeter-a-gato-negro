@@ -1,0 +1,235 @@
+body {
+background-color: #80592552;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  
+}
+
+ 
+
+
+.menus{
+width: 120px;
+  align-items: center;
+  text-align: center;
+
+}
+ .menuimg{
+
+  width: 100%;
+ }
+.barranavegacion ul li :hover{
+   width: 120px;
+     border-radius: 20px;
+     color: rgb(255, 255, 255);
+     font-size: 19px;
+     background-color: rgb(139, 100, 68);
+}
+a{ width: 100px;
+
+ }
+
+.menu a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+}
+ 
+.boton-reserva {
+  background-color: rgb(155, 119, 119);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+ 
+/* Sección principal */
+.seccion-principal {
+  display: flex;
+  justify-content: space-between;
+  
+  padding: 40px;
+  background-color: #f9f9f9;
+}
+ 
+.texto-principal {
+  width: 50%;
+}
+ 
+
+/* Botones */
+
+
+.botones a {
+
+
+  display: inline-block;
+  margin-right: 10px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+}
+.botones a :hover{
+
+    background-color: rgb(177, 134, 134);
+}
+ 
+.boton-amarillo {
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+}
+.boton-rojo {
+  background-color: rgb(139, 100, 68);
+  color: rgb(255, 255, 255);
+}
+ 
+.imagen-circularcafe {
+
+flex-flow: column;
+}
+
+
+/* Razones para elegirnos */
+
+
+
+/* Tarjeta roja principal */
+ .tarjeta-destacada {
+      background-color: rgb(150, 112, 80);
+      color: white;
+      padding: 30px;
+      border-radius: 10px;
+      height: 100%;
+ }
+
+    /* Tarjetas de características */
+.tarjeta-caracteristica {
+  background-color: #94807eab;
+      
+      border-radius: 10px;
+      padding: 30px;
+      text-align: center;
+      height: 100%;
+}
+
+/* Icono redondo encima del título */
+.icono-caracteristica {
+      width: 100%;
+      padding-bottom: 30px;
+      border-radius: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+}
+
+.icono-caracteristica img {
+    width: 100%;
+    border-radius: 100%;
+}
+
+
+ 
+.caja {
+  width: 20%;
+  padding: 20px;
+  background-color: #2e9b20;
+  text-align: center;
+  border-radius: 8px;
+}
+ 
+.caja.roja {
+  background-color: rgb(129, 92, 70);
+  color: white;
+}
+ 
+/* Menú */
+.seccion-menu {
+  background-color: #cecce9;
+  padding: 40px;
+  text-align: center;
+}
+ 
+.categorias {
+  margin: 20px 0;
+}
+ 
+.categorias button {
+  margin: 5px;
+  padding: 10px 15px;
+  background-color: #eee;
+  border: none;
+  cursor: pointer;
+}
+ 
+.categorias .activo {
+  background-color: #3498db;
+  color: white;
+}
+ 
+
+
+
+
+/*--- tarjetas del menu--*/
+
+    .tarjeta-plato {
+      background-color: #8b6b4cb6;
+      display: flex;
+      flex-direction: row;
+    }
+    .tarjeta-plato img {
+      width: 300px;
+      height: auto;
+      object-fit: cover;
+    }
+    .titulo-seccion {
+      text-align: center;
+      font-weight: bold;
+      margin-top: 40px;
+      margin-bottom: 20px;
+    }
+.tarjetas-menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+ 
+/* Especialidad del chef */
+.seccion-chef {
+  background-color: #cecce9;
+  padding: 40px;
+  text-align: center;
+}
+ 
+.tarjetas-chef {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+ 
+.tarjeta {
+  width: 100px;
+ 
+  background-color: #eeeeee;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+}
+ 
+/* Testimonios */
+  .seccion-testimonio {
+    background-color: #8a674071;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .imagen-circular1 {
+      width: 30%;
+      
+      object-fit: cover;
+      border-radius: 100%;
+      background-color: #000;
+      
+    }

@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafeteria</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.CSS">
+</head>
+<body>
+ 
+  <!-- Barra de navegación centrada con Bootstrap -->
+<nav class="navbar navbar-expand-lg bg-light px-4 barranavegacion justify-content-center" id="panel1">
+  <div class="container-fluid">
+ 
+    <!-- Logo al inicio -->
+    <a class="navbar-brand me-3" href="#">
+<img src="img/cafe negro.png" alt="Logo" width="90" height="90">
+    </a>
+ 
+    <!-- Botón responsive para móviles -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+ 
+    <!-- Menú colapsable -->
+    <div class="collapse navbar-collapse justify-content-center barra-panel" id="menuPrincipal">
+      <ul class="navbar-nav mb-2 mb-lg-0 justify-content-center">
+        <li class="nav-item"><a class="nav-link menus " href="#">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link menus " href="#sobre-nosotros">Acerca de</a></li>
+        <li class="nav-item"><a class="nav-link menus " href="#menu-cafe">Menú</a></li>
+        <li class="nav-item"><a class="nav-link menus " href="#eventos">Eventos</a></li>
+        <li class="nav-item"><a class="nav-link menus " href="#cocineros">Chefs</a></li>
+        <li class="nav-item"><a class="nav-link menus " href="#galerias">Galería</a></li>
+        <li class="nav-item"><a class="nav-link menus " href="#Contáctanos">Contáctanos</a></li>
+      </ul>
+    </div>
+ 
+    <!-- Botón de reserva al final -->
+    <div class="d-none d-lg-block">
+      <a class="btn btn-danger" href="#">Reserva</a>
+    </div>
+ 
+  </div>
+</nav>
+ 
+  <!-- Hero -->
+  <div class=" flex-wrap py-5 d-flex justify-content-between align-items-center p-5 text-center" id="inicio">
+    <div class="col-12 col-md-6 ">
+      <h1>Donde el café sabe a recuerdos</h1>
+      <p> Ven y disfuta de una taza de café, en un espacio difrente y único.  Donde podras preparar tu café a tu gusto como en tu casa.</p>
+      <div class="d-flex gap-2 p-5 justify-content-center">
+        <a href="#sobre-nosotros" class="btn boton-rojo">Haz tu reserva</a>
+        <a href="#menus" class="btn boton-amarillo">Visita nuestro Menú</a>
+      </div>
+    </div class="col-12 col-md-6">
+    <div class="imagen-circularcafe d-flex"> <img class ="img-fluid rounded-circle mb-3" src="img/mejor cafe gourmet.jpg" alt="">
+    </div>
+  </div>
+  </div>
+ 
+  <!-- seccion Sobre Nosotros -->
+
+  <section class="py-5 seccion-morada text-center bg-black " id="sobre-nosotros">
+    
+     <div class="container-fluid">                  
+
+    <h2 class=" text-center text-white fw-bold mb-5">Conozca más Sobre Nosotros</h2>  
+  
+    <div class="row align-items-center"> 
+
+      <div class=" col-md-6 mb-4 mb-md-0"> 
+
+
+        <div class="ratio ratio-16x9"> 
+          <iframe src="https://www.youtube.com/embed/nyDnQQSUfL0?si=VELSAZz0QB1bOrUs" title="Tour cafetería" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div> 
+      </div> 
+      <div class="col-md-6 "> 
+      <h4 class="text-white"> <strong>Del campo a tu taza</strong></h4>
+        <p class=" text-white">Cada grano cuenta una historia y cada historia trae recuerdos   </p>
+      </div>
+         </div >
+          <div class="container-fluid align-items-center justify-content-center ">
+      </div>
+    </div>
+
+    <!--- incio de boton de reserva --> 
+    <div class=" bg-warning py-5 ">
+         <a href="https://wa.me/50699999999" target="_blank" class="  btn-btn-whatsapp mt-3 ">Reserva con Nosotros <i class="bi bi-whatsapp"></i></a>
+       </div> 
+      
+  
+  </section>
+ 
+  <!-- Por qué Elegirnos -->
+<div class="container py-5">
+  <div class="row g-4">
+
+    <!-- Tarjeta principal (roja) -->
+<div class="col-md-3 text-center">
+  <div class="tarjeta-destacada">
+    <h5><strong>¿Por qué elegirnos?</strong></h5>
+    <p style="color: black;">
+      En nuestra cafetería cada taza cuenta una historia: café de origen, preparado con pasión,
+      en un ambiente cálido y auténtico. Más que café, ofrecemos experiencias.
+    </p>
+  </div>
+</div>
+
+    <!-- Tarjeta de característica 1 -->
+    <div class="col-md-3">
+      <div class="tarjeta-caracteristica">
+        <div class="icono-caracteristica">
+          <img src="img/imagenes 3/imagen 2.jpeg" alt="ícono">
+        </div>
+        <h5><strong>Calidad Artesanal</strong></h5>
+<p>Nuestros granos son seleccionados a mano para garantizar un sabor inigualable.</p>
+
+      </div>
+    </div>
+
+    <!-- Tarjeta de característica 2 -->
+    <div class="col-md-3">
+      <div class="tarjeta-caracteristica">
+        <div class="icono-caracteristica">
+          <img src="img/imagenes 3/imagen 1.jpg" alt="ícono">
+        </div>
+        <h5><strong>Ambiente Acogedor</strong></h5>
+<p>Espacios diseñados para que te relajes, trabajes o compartas momentos especiales.</p>
+
+      </div>
+    </div>
+
+    <!-- Tarjeta de característica 3 -->
+    <div class="col-md-3">
+      <div class="tarjeta-caracteristica">
+        <div class="icono-caracteristica">
+          <img src="img/imagenes 3/imagen 3.jpeg" alt="ícono">
+        </div>
+        <h5><strong>Variedad Única</strong></h5>
+<p>Desde café tradicional hasta mezclas con licor, tenemos algo para todos los gustos.</p>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+ 
+  <!-- Menú-->
+  <section class="py-5 seccion-morada text-center" id="menu-cafe">
+     <div class="container mt-3">
+
+
+  <!-- Menú de navegación --> 
+  <!----SECCION DE TAGS  -->
+  <!-- Navegación de pestañas -->
+  <!-- Navegación de pestañas -->
+  <!-- Título principal -->
+  <div class="container text-center">
+    <h2 class="titulo-seccion" id="menus">Nuestro Menú</h2>
+  </div>
+
+  
+<div class="container mb-4">
+  <ul class="nav nav-tabs justify-content-center" id="menuTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="clasico-tab" data-bs-toggle="tab" data-bs-target="#clasico" type="button" role="tab">Café Clásico</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="frios-tab" data-bs-toggle="tab" data-bs-target="#frios" type="button" role="tab">Cafés Fríos</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="licor-tab" data-bs-toggle="tab" data-bs-target="#licor" type="button" role="tab">Cafés con Licor</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="sur-tab" data-bs-toggle="tab" data-bs-target="#sur" type="button" role="tab">Café del Sur</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="dulces-tab" data-bs-toggle="tab" data-bs-target="#dulces" type="button" role="tab">Cafés Dulces</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="organicos-tab" data-bs-toggle="tab" data-bs-target="#organicos" type="button" role="tab">Cafés Orgánicos</button>
+    </li>
+  </ul>
+
+  <!-- Contenido de cada tab -->
+  <div class="tab-content mt-4 menuimg"  id="menuTabsContent">
+
+    <!-- Café Clásico -->
+    <div class="tab-pane fade show active" id="clasico" role="tabpanel">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/tmp_ab13ed4d-1b04-4c0a-a103-e8b5ca0bc003.jpeg" class="img-fluid"  alt="Café negro">
+            <div class="card-body">
+              <h5 class="card-title">Café Negro</h5>
+              <p class="card-text">Café filtrado clásico, fuerte y aromático. Ideal para los amantes del sabor puro.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/expresso.jpg" class="img-fluid"   alt="Espresso">
+            <div class="card-body">
+              <h5 class="card-title">Espresso</h5>
+              <p class="card-text">Un café corto, intenso y concentrado, perfecto para un impulso de energía.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cafés Fríos -->
+    <div class="tab-pane fade" id="frios" role="tabpanel">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/tmp_e9f688eb-546f-43cb-9b85-4cf9b23e4177.jpeg" class="img-fluid" alt="Cold Brew">
+            <div class="card-body">
+              <h5 class="card-title">Cold Brew</h5>
+              <p class="card-text">Café infusionado en frío durante 12 horas, suave y refrescante.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/tmp_50a4b288-95e9-4c34-b4d8-e6b1bba769f7.jpeg" class="img-fluid" alt="Iced Latte">
+            <div class="card-body">
+              <h5 class="card-title">Iced Latte</h5>
+              <p class="card-text">Espresso mezclado con leche fría y hielo. Perfecto para días calurosos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cafés con Licor -->
+    <div class="tab-pane fade" id="licor" role="tabpanel">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/tmp_bb8f4ff7-8f38-49fe-9604-1147c56d1bd9.jpeg" class="img-fluid" alt="Irish Coffee">
+            <div class="card-body">
+              <h5 class="card-title">Irish Coffee</h5>
+              <p class="card-text">Café caliente con whisky irlandés y crema batida. Un clásico reconfortante.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/tmp_062b6123-2f54-4ed2-a4d8-1c5d7c58638d.jpeg" class="img-fluid" alt="Café con licor de almendra">
+            <div class="card-body">
+              <h5 class="card-title">Amaretto Latte</h5>
+              <p class="card-text">Café suave combinado con licor de almendras para un sabor dulce y tostado.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Café del Sur -->
+    <div class="tab-pane fade" id="sur" role="tabpanel">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/tmp_a30c787e-818b-4888-9903-3eeebab0a1fb.jpeg" class="img-fluid" alt="Café del Sur">
+            <div class="card-body">
+              <h5 class="card-title">Café Chorreado</h5>
+              <p class="card-text">Preparado con método tradicional costarricense, sabor auténtico de montaña.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/tmp_b46e2a8d-19f1-4367-b814-355fedff2830.jpeg" class="img-fluid" alt="Café de altura">
+            <div class="card-body">
+              <h5 class="card-title">Café de Altura</h5>
+              <p class="card-text">Granos seleccionados del sur de Costa Rica, con notas florales y achocolatadas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cafés Dulces -->
+    <div class="tab-pane fade" id="dulces" role="tabpanel">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/tmp_998bf269-5ca8-4002-829a-9b63b48c8be7.jpeg" class="img-fluid" alt="Mocaccino">
+            <div class="card-body">
+              <h5 class="card-title">Mocaccino</h5>
+              <p class="card-text">Combinación de espresso, leche vaporizada y chocolate. Un postre en taza.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/tmp_749ee108-5fcf-4d4d-94e7-4901db811cf9.jpeg" class="img-fluid" alt="Caramel Latte">
+            <div class="card-body">
+              <h5 class="card-title">Caramel Latte</h5>
+              <p class="card-text">Café con leche infusionado con caramelo, cremoso y dulce.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cafés Orgánicos -->
+    <div class="tab-pane fade" id="organicos" role="tabpanel">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/tmp_8564d05b-6b51-4b6f-992b-eda811e669d6.jpeg" class="img-fluid" alt="Orgánico de finca">
+            <div class="card-body">
+              <h5 class="card-title">Café Orgánico de Finca</h5>
+              <p class="card-text">Cultivado sin pesticidas, respetando el medio ambiente y la biodiversidad.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card tarjeta-plato">
+            <img src="img/img menu/tmp_1f211bff-0366-4883-acd3-24cf2df5680d.jpeg" class="img-fluid" alt="Orgánico Premium">
+            <div class="card-body">
+              <h5 class="card-title">Orgánico Premium</h5>
+              <p class="card-text">Selección especial de granos orgánicos, con perfil suave y equilibrado.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  
+
+  <!-- Especialidad del Chef -->
+  <section class="py-5 seccion-morada text-center">
+  <h2>Especialidad del Chef</h2>
+  <div class="container mt-4">
+    <div class="row justify-content-center">
+      <div class="col-md-3 mb-3">
+        <div class="card">
+          <img src="img/croissant chef.jpg" alt="">
+          <div class="card-body">
+            <h5 class="card-title">Croissant relleno de café</h5>
+            <p class="card-text">Masa hojaldrada con crema de espresso, una delicia europea con un toque local.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <div class="card">
+          <img src="img/tiramisu chef.jpg" alt="">
+          <div class="card-body">
+            <h5 class="card-title">Tiramisú de la casa</h5>
+            <p class="card-text">Nuestro postre estrella con capas de sabor intenso a café y cacao.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <div class="card">
+          <img src="img/cafe barista chef.jpg" alt="">
+          <div class="card-body">
+            <h5 class="card-title">Café al estilo barista</h5>
+            <p class="card-text">Una obra de arte líquida preparada por nuestros baristas certificados.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Testimonios -->
+   <div class="container seccion-testimonio">
+    <h3><strong>Que dicen de Nosotros</strong></h3>
+<p>“El mejor café de la ciudad, ambiente cálido y excelente atención.” Laura G.</p>
+
+    <!-- Imagen circular -->
+    <img src="img/imagenes 3/pexels-market-in-sas-426016625-15304714.jpg" alt="Testimonio" class="imagen-circular1">
+  </div>
+
+
+
+  <!-- Galería -->
+  <section class="container mt-5" id="galerias">
+    <h2 class="text-center fw-bold mb-4">Galería</h2>
+    <div class="row">
+      <!-- Imagen 1 -->
+      <div class="col-md-6 mb-3">
+        <img src="img/galeria/pexels-jovan-popovic-1401806-28496565.jpg" class="img-fluid" data-bs-toggle="modal" data-bs-target="#modalImagen1" style="cursor:pointer;">
+      </div>
+      <!-- Imagen 2 -->
+      <div class="col-md-6 mb-3">
+        <img src="img/galeria/pexels-mwabonje-1694874.jpg" class="img-fluid" data-bs-toggle="modal" data-bs-target="#modalImagen2" style="cursor:pointer;">
+      </div>
+      <!-- Imagen 3 -->
+      <div class="col-md-6 mb-3">
+        <img src="img/galeria/pexels-vicky-3104526.jpg" class="img-fluid" data-bs-toggle="modal" data-bs-target="#modalImagen3" style="cursor:pointer;">
+      </div>
+      <!-- Imagen 4 -->
+      <div class="col-md-6 mb-3">
+        <img src="img/galeria/pexels-viktoria-alipatova-1083711-2074120.jpg" class="img-fluid" data-bs-toggle="modal" data-bs-target="#modalImagen4" style="cursor:pointer;">
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Chefs -->
+  <section class="container mt-5 mb-5" id="cocineros">
+    <h2 class="text-center fw-bold mb-4">Nuestros Chef Profesionales</h2>
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="img/chef/pexels-ketut-subiyanto-4349736.jpg" class="card-img-top" alt="Chef 1">
+          <div class="card-body">
+            <h5 class="card-title">ALina</h5>
+            <p class="card-text">Este es un texto de ejemplo para describir al chef profesional.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="img/chef/pexels-ketut-subiyanto-4349862.jpg" class="card-img-top" alt="Chef 2">
+          <div class="card-body">
+            <h5 class="card-title">Andrea</h5>
+            <p class="card-text">Este es un texto de ejemplo para describir al chef profesional.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="img/chef/John.jpg" class="card-img-top" alt="Chef 3">
+          <div class="card-body">
+            <h5 class="card-title">John</h5>
+            <p class="card-text">Este es un texto de ejemplo para describir al chef profesional.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Modales para imágenes -->
+  <!-- Modal 1 -->
+  <div class="modal fade" id="modalImagen1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <img src="img/galeria/pexels-jovan-popovic-1401806-28496565.jpg" class="img-fluid" alt="Imagen grande 1">
+      </div>
+    </div>
+  </div>
+  <!-- Modal 2 -->
+  <div class="modal fade" id="modalImagen2" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <img src="img/galeria/pexels-mwabonje-1694874.jpg" class="img-fluid" alt="Imagen grande 2">
+      </div>
+    </div>
+  </div>
+  <!-- Modal 3 -->
+  <div class="modal fade" id="modalImagen3" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <img src="img/galeria/pexels-vicky-3104526.jpg" class="img-fluid" alt="Imagen grande 3">
+      </div>
+    </div>
+  </div>
+  <!-- Modal 4 -->
+  <div class="modal fade" id="modalImagen4" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <img src="img/galeria/pexels-viktoria-alipatova-1083711-2074120.jpg" class="img-fluid" alt="Imagen grande 4">
+      </div>
+    </div>
+</div>
+ <!-- Sección de Reserva tu Mesa -->  <section class="bg-light py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="img/cafe negro.png" alt="Imagen del restaurante" class="img-fluid border">
+        </div>
+        <div class="col-md-6">
+          <h4 class="fw-bold">Reserva tu Mesa</h4>
+          <p>Disfruta de una experiencia única con aroma, sabor y calidez en cada rincón. ¡Te esperamos!</p>
+          <p><strong>Horario de apertura:</strong><br>Lunes a viernes de 9am a 8pm</p>
+          <p><strong>Ubicación:</strong><br>Liberia, Costa Rica</p>
+          <p><strong>Llámanos:</strong><br>+506 9999 9999</p>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- Formulario de Reserva -->  <section class="py-5 bg-white">
+    <div class="container">
+      <h4 class="text-center mb-4">Reserva ahora</h4>
+      <form>
+        <div class="mb-3">
+          <label for="correo" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="correo" placeholder="nombre@ejemplo.com">
+        </div>
+        <div class="mb-3">
+          <label for="cantidad" class="form-label">Número de sillas</label>
+          <input type="number" class="form-control" id="cantidad" placeholder="1">
+        </div>
+        <div class="mb-3">
+          <label for="seleccion" class="form-label">Opciones</label>
+          <select multiple class="form-select" id="seleccion">
+            <option>Opcion 1</option>
+            <option>Opcion 2</option>
+            <option>Opcion 3</option>
+            <option>Opcion 4</option>
+            <option>Opcion 5</option>
+            <option>Opcion 6</option>
+            <option>Opcion 7</option>
+            <option>Opcion 8</option>
+
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="mensaje" class="form-label">Mensaje</label>
+          <textarea class="form-control" id="mensaje" rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn btn-danger">Enviar</button>
+      </form>
+    </div>
+  </section>  <!-- Sección de Eventos -->  <section class="py-5" id="eventos">
+    <div class="container">
+      <h4 class="text-center mb-4">Crea Momentos Inolvidables</h4>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <img src="img/imagenes 3/pexels-viktoria-alipatova-1083711-2074124.jpg" alt="Evento 1" class="img-fluid border">
+        </div>
+        <div class="col-md-6">
+          <div class="row g-3">
+            <div class="col-6">
+              <img src="img/imagenes 3/pexels-vicky-3104527.jpg" alt="Evento 2" class="img-fluid border">
+            </div>
+            <div class="col-6">
+              <img src="img/imagenes 3/pexels-viktoria-alipatova-1083711-2074124.jpg" alt="Evento 3" class="img-fluid border">
+            </div>
+            
+          
+          </div>
+          
+        </div>
+        
+      </div>
+      <div class="mt-4 p-4 border rounded d-flex justify-content-between align-items-center">
+        <div>
+          <h6 class="fw-bold">Estás Listo para planificar tu evento Especial</h6>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+        <button class="btn btn-danger">Reserva tu lugar</button>
+      </div>
+    </div>
+  </section>  <!-- Sección de Contacto -->  <section class="py-5 bg-light" id="Contáctanos">
+    <div class="container col-12 ">
+      <h4 class="text-center col-12 ">¿Necesitas Ayuda? Contáctanos</h4>
+      <iframe class=" container-fluid p-4" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9326.580200269773!2d-85.44648952808528!3d10.630366783424634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f7562ccab8621dd%3A0x6b9ddf7705c3302b!2sLiberia%2C%20Provincia%20de%20Guanacaste%2C%20Liberia!5e0!3m2!1ses-419!2scr!4v1753995618840!5m2!1ses-419!2scr" width="400" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="row text-center">
+        <div class="col-md-6 p-4 border">
+          <p><strong>DIRECCIÓN</strong><br>Av 101B, Liberia, Costa Rica</p>
+        </div>
+        <div class="col-md-6 p-4 border">
+          <p><strong>Llámanos</strong><br>+506 9999 9999</p>
+        </div>
+        <div class="col-md-6 p-4 border">
+          <p><strong>Envíanos un correo electrónico</strong><br>info@ejemplo.com</p>
+        </div>
+        <div class="col-md-6 p-4 border">
+          <p><strong>Horario de apertura</strong><br>Lunes a viernes: 9:00 - 20:00</p>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- Pie de página -->  <footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+      <a href="#panel"><img src="img/cafe negro.png" width=" 80px"></a>
+     <p>Gracias por elegirnos como tu espacio para saborear el mejor café artesanal en Liberia.</p>
+
+      <small>Creado por:</small>
+    </div>
+  </footer> 
+</body>
+</html>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+</body>
+</html>
